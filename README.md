@@ -24,5 +24,5 @@ Project ini merupakan website Curriculum Vitae (CV) digital yang dibuat mengguna
 cv-adminlte/
 │
 ├── cv.html
-├── style.css
+├── cv.css
 └── README.md
